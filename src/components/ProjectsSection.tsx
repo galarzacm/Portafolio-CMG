@@ -24,6 +24,20 @@ export function ProjectsSection() {
   // 🧠 Proyectos React / Front-End / Back-End
   const reactProjects = [
     {
+      title: "Comparador E24 vs SIRF",
+      description:
+        "Aplicación web full stack para conciliación automática de movimientos bancarios entre E24 y SIRF, con procesamiento masivo de CSV y generación de reportes Excel.",
+      image: "ecommerce-Swagger.jpg",
+      technologies: ["React", "Vite", "react", "express", "node"],
+      type: "SPA (Single Page Application)",
+      icon: Monitor,
+      gradient: "var(--gradient-accent)",
+      demoLink: "https://e24vs-sirf.vercel.app/",
+      githubLink: "https://github.com/galarzacm/E24vsSIRF",
+      backLink: "#",
+      
+    },
+    {
       title: "Pet Adoption",
       description:
         "Aplicación web diseñada para conectar refugios con adoptantes, optimizando la gestión de adopciones y el seguimiento de mascotas. Desarrollada con Next.js, React, Node.js, Express y Prisma. Integración de Stripe y autenticación JWT.",

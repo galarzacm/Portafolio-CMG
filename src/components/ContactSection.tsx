@@ -350,7 +350,10 @@ export function ContactSection() {
                   whileHover={{ scale: 1.05, rotate: 5 }}
                   transition={{ type: "spring", stiffness: 300 }}
                 >
-                  <QrCode className="w-14 h-14 text-white" />
+                  {/* <QrCode className="w-14 h-14 text-white" /> */}
+                  {/* <h2>Escaneá el QR</h2> */}
+  <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://portafolio-cmg.vercel.app/"
+       alt="QR a mi página"></img>
                 </motion.div>
 
                 <p
@@ -359,6 +362,7 @@ export function ContactSection() {
                 >
                   Mi perfil completo
                 </p>
+               
                 <p
                   className="text-xs mb-4"
                   style={{ color: "var(--muted-foreground)" }}
